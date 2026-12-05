@@ -48,7 +48,6 @@ noto-fonts
 noto-fonts-cjk
 noto-fonts-emoji
 ntfs-3g
-obs-studio
 openssh
 openvpn
 otf-font-awesome
@@ -68,10 +67,8 @@ rustup
 scrcpy
 shellcheck
 slurp
-swayfx
 swayidle
 swaylock
-teams-for-linux
 thunar
 thunar-archive-plugin
 thunar-volman
@@ -95,3 +92,4 @@ xdg-desktop-portal-wlr
 xdg-user-dirs
 xdg-utils
 zoxide
+helix
